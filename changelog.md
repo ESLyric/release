@@ -1,5 +1,14 @@
 问题反馈与建议：[https://github.com/ESLyric/feedback/issues](https://github.com/ESLyric/feedback/issues)
 
+# v1.0.8.1
+**新增**
+- 桌面歌词、悬浮歌词新增“锁定后按住 Ctrl 可临时解锁”选项（默认开启）。锁定后按住 Ctrl 将鼠标移入歌词窗口即可临时解锁，鼠标移出后恢复锁定。旧配置升级后自动启用该选项，悬浮歌词同步支持此功能。
+
+
+**修复**
+- 修复 UTAG 格式的网络广播未被正确识别，导致“播放网络广播时忽略歌词时间戳”设置对其不生效的问题
+- 修复歌词搜索页面歌词源菜单中“使用全局设置”勾选状态显示不正确的问题
+
 # v1.0.8.0
 **新增**
 - 布局新增`playlist`元素：通过`playlist-item`模板生成播放列表，支持`%list_index%`/`%list_total%`/`%list_selected%`/`%list_focused%`/`%list_isplaying%`/`%list_hovered%`等行内字段、列按钮交互、右键菜单、滚轮滚动及`follow-active-playlist`设置
